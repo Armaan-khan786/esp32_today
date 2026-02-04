@@ -1,0 +1,11 @@
+﻿{
+  "agentId": 22,
+  "agentName": "ARMAAN7876",
+  "poolId": 1,
+  "poolName": "Default",
+  "serverUrl": "https://pipelinesghubeus22.actions.githubusercontent.com/LgSojiAxKxoaeloQBWdHprFovCoxOzz0NZ9rKIiugWzb5JulC2/",
+  "gitHubUrl": "https://github.com/Armaan-khan786/esp32-autoflash",
+  "workFolder": "_work",
+  "useV2Flow": true,
+  "serverUrlV2": "https://broker.actions.githubusercontent.com/"
+}

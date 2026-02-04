@@ -1,0 +1,12 @@
+﻿{
+  "repositoryName": "Armaan-khan786/esp32-autoflash",
+  "pipelineDirectory": "esp32-autoflash",
+  "workspaceDirectory": "esp32-autoflash\\esp32-autoflash",
+  "repositories": {
+    "Armaan-khan786/esp32-autoflash": {
+      "repositoryPath": "esp32-autoflash\\esp32-autoflash",
+      "lastRunOn": "02/03/2026 13:20:13 +05:30"
+    }
+  },
+  "lastRunOn": "02/03/2026 13:37:38 +05:30"
+}
